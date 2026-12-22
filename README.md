@@ -1,4 +1,4 @@
-## EXPERIMENT NO. 1 – VERIFICATION OF KIRCHHOFF'S LAWS 
+## EXPERIMENT NO. 1 – VERIFICATION OF KIRCHHOFF'S LAWS
 
 | **Name:** | Sabarishwarar S.P | **Reg. No.:** | 26010660 |
 |---|---|---|---|
